@@ -1,0 +1,321 @@
+.form-all {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  margin: 72px auto;
+  width: 100%
+}
+
+
+li.form-line:not([data-payment=true]) [data-wrapper-react=true] {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-align: start;
+  align-items: flex-start
+}
+
+.form-line {
+  padding: 12px 10px;
+  margin: 12px 4px;
+  border-radius: 3px;
+  position: relative;
+  width: 100%;
+  transition: background-color .15s;
+  /* background-color: #f4f4f4; */
+  
+  
+}
+
+.form-line,
+ul.page-section {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  -ms-flex-align: start;
+  align-items: flex-start
+}
+
+.form-label {
+  display: inline-block;
+  font-weight: 500;
+  word-break: break-word
+}
+
+.form-sub-label {
+  font-size: .75em;
+  margin-top: 11px;
+  margin-left: 2px;
+  display: block;
+  word-break: break-word
+}
+
+.form-sub-label-container {
+  -ms-flex: 1 1 100%;
+  flex: 1 1 100%
+}
+
+.form-input-wide {
+  width: 100%
+}
+
+.form-line:not(.fixed-width) .form-dropdown,
+.form-line:not(.fixed-width) .form-spinner,
+.form-line:not(.fixed-width) .form-textarea,
+.form-line:not(.fixed-width) .form-textbox:not(.time-dropdown):not(#productSearch-input),
+.form-line:not(.fixed-width) .signature-pad-passive {
+  min-width: 100%;
+  max-width: 100%
+}
+
+.form-textbox {
+  padding: 0 .625em
+}
+
+.form-dropdown:not([size]),
+.form-textbox {
+  height: 2.5em
+}
+
+.form-checkbox-item label,
+.form-radio-item label {
+  width: 100%;
+  padding-right: 5px;
+  word-break: break-word
+}
+
+.form-checkbox,
+.form-radio {
+  position: absolute;
+  opacity: 0;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px)
+}
+
+.form-checkbox+label,
+.form-checkbox+span,
+.form-radio+label,
+.form-radio+span {
+  padding-left: 30px;
+  min-height: 20px;
+  font-size: .9375em;
+  position: relative;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  word-break: break-word
+}
+
+.form-checkbox+label:before,
+.form-checkbox+span:before,
+.form-radio+label:before,
+.form-radio+span:before {
+  width: 20px;
+  height: 20px;
+  border: 1px solid;
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0
+}
+
+.form-checkbox+label:after,
+.form-checkbox+span:after,
+.form-radio+label:after,
+.form-radio+span:after {
+  transform: scale(0);
+  opacity: 0;
+  transition: transform .2s, opacity .2s
+}
+
+.form-multiple-column,
+.form-single-column {
+  width: 100%;
+  display: inline-block
+}
+
+.form-multiple-column .form-checkbox-item,
+.form-multiple-column .form-radio-item,
+.form-single-column .form-checkbox-item,
+.form-single-column .form-radio-item {
+  float: left
+}
+
+.form-multiple-column .form-checkbox-item:not(.formCheckboxOther):not(:last-child),
+.form-multiple-column .form-radio-item:not(.formRadioOther):not(:last-child),
+.form-single-column .form-checkbox-item:not(.formCheckboxOther):not(:last-child),
+.form-single-column .form-radio-item:not(.formRadioOther):not(:last-child) {
+  margin-bottom: 10px
+}
+
+.form-multiple-column[data-columncount="2"] .form-checkbox-item,
+.form-multiple-column[data-columncount="2"] .form-radio-item {
+  width: 50%
+}
+
+.form-radio+label:before,
+.form-radio+span:before {
+  border-radius: 50%;
+  transition: border-color .15s
+}
+
+.form-radio+label:after,
+.form-radio+label div:after,
+.form-radio+span:after,
+.form-radio+span div:after {
+  top: 3px;
+  left: 3px;
+  width: 14px;
+  height: 14px;
+  content: "";
+  position: absolute;
+  border-radius: 50%
+}
+
+.form-checkbox:checked+label:after,
+.form-radio:checked+label:after {
+  opacity: 1;
+  transform: scale(1)
+}
+
+/* Address */
+.form-address-table {
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap
+}
+
+.form-address-line-wrapper,
+.form-address-table {
+  display: -ms-flexbox;
+  display: flex;
+  width: 100%;
+  gap: 24px
+}
+
+.form-address-line {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex: 1 0 30%;
+  flex: 1 0 30%
+}
+
+.jf-form-buttons {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-align: center;
+  align-items: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  height: 3em;
+  width: auto;
+  min-width: 128px;
+  color: #2c3345;
+  font-size: 1em;
+  border-radius: 4px;
+  background-color: transparent;
+  border: 1px solid;
+  cursor: pointer;
+  font-weight: 500;
+  font-family: inherit
+}
+
+.form-buttons-wrapper,
+.form-submit-clear-wrapper {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  -ms-flex-pack: center;
+  justify-content: center;
+  position: relative;
+  margin: 0 -38px 10px;
+  padding: 30px 52px;
+  border-top: 1px solid
+}
+
+/* Image and header data */
+
+.form-header-group {
+  border-bottom: 1px solid;
+  padding: 14px;
+  margin-top: 1.25em;
+  margin-bottom: .75em
+}
+
+.header-logo img {
+  max-width: none
+}
+
+.form-header-group[data-imagealign] {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-align: center;
+  align-items: center
+}
+
+.form-header-group[data-imagealign=Left] .header-text {
+  margin-left: 1.25em
+}
+
+/* Form Shape */
+.form-all {
+  border-radius: 3px;
+  box-shadow: 0 4px 4px rgba(87, 100, 126, .21);
+  background-color: #fff;
+  max-width: 752px
+}
+
+.form-line {
+  margin-top: 12px;
+  margin-bottom: 12px
+}
+
+/* Radio Tick */
+.form-radio+label:after,
+.form-radio+span:after {
+  background-color: #2e69ff
+}
+
+/* Checkbox tick */
+.form-checkbox:checked+label:before,
+.form-checkbox:checked+span:before,
+.form-checkbox:checked+span label:before {
+  border-color: #2e69ff;
+  background-color: #2e69ff
+}
+
+
+/* Footer Line */
+.form-buttons-wrapper,
+.form-pagebreak,
+.form-submit-clear-wrapper {
+  border-color: #e5e7f2
+}
+
+/* Header Line */
+.divider,
+.form-header-group {
+  border-color: #ededf1
+}
+
+.form-submit-button-gray-900.submit-button,
+li[data-type=control_button] button.jf-form-buttons.form-submit-button-gray-900.submit-button {
+  color: #fff;
+  border-color: #0a0b0d;
+  background-color: #0a0b0d
+}
+
+.form-line-column:not(.fixed-width) .form-dropdown,
+.form-line-column:not(.fixed-width) .form-textarea,
+.form-line-column:not(.fixed-width) .form-textbox {
+  width: 100% !important
+}
+
+.submit-button {
+  width: auto;
+  min-width: 180px
+}
